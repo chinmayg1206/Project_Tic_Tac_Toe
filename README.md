@@ -3,7 +3,7 @@ Tic Tac Toe
 
 Team Members-
 Pratham Jain
-Manish Gupta
+Manish Tyagi
 Kushal Yadav
 Chinmay Gupta
 
